@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shapes & Colors - Learning Fun!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Main Menu -->
+        <div id="main-menu" class="screen active">
+            <h1 class="title">🎨 Learning Fun! 🔶</h1>
+            <div class="menu-buttons">
+                <button class="menu-btn shapes-btn" onclick="showScreen('shapes')">
+                    <div class="btn-icon">🔷</div>
+                    <div class="btn-text">SHAPES</div>
+                </button>
+                <button class="menu-btn colors-btn" onclick="showScreen('colors')">
+                    <div class="btn-icon">🌈</div>
+                    <div class="btn-text">COLORS</div>
+                </button>
+                <button class="menu-btn animals-btn" onclick="showScreen('animals')">
+                    <div class="btn-icon">🐶</div>
+                    <div class="btn-text">ANIMALS</div>
+                </button>
+            </div>
+        </div>
+
+        <!-- Shapes Screen -->
+        <div id="shapes-screen" class="screen">
+            <div class="header">
+                <button class="back-btn" onclick="showScreen('main-menu')">← Back</button>
+                <h2>🔶 Learn Shapes! 🔶</h2>
+            </div>
+            <div class="shapes-grid">
+                <div class="shape-item" data-shape="circle">
+                    <div class="shape circle"></div>
+                    <div class="shape-name">Circle</div>
+                </div>
+                <div class="shape-item" data-shape="square">
+                    <div class="shape square"></div>
+                    <div class="shape-name">Square</div>
+                </div>
+                <div class="shape-item" data-shape="triangle">
+                    <div class="shape triangle"></div>
+                    <div class="shape-name">Triangle</div>
+                </div>
+                <div class="shape-item" data-shape="rectangle">
+                    <div class="shape rectangle"></div>
+                    <div class="shape-name">Rectangle</div>
+                </div>
+                <div class="shape-item" data-shape="star">
+                    <div class="shape star">⭐</div>
+                    <div class="shape-name">Star</div>
+                </div>
+                <div class="shape-item" data-shape="heart">
+                    <div class="shape heart">❤️</div>
+                    <div class="shape-name">Heart</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Colors Screen -->
+        <div id="colors-screen" class="screen">
+            <div class="header">
+                <button class="back-btn" onclick="showScreen('main-menu')">← Back</button>
+                <h2>🌈 Learn Colors! 🌈</h2>
+            </div>
+            <div class="colors-grid">
+                <div class="color-item" data-color="red">
+                    <div class="color-circle red"></div>
+                    <div class="color-name">Red</div>
+                    <div class="color-emoji">🍎</div>
+                </div>
+                <div class="color-item" data-color="blue">
+                    <div class="color-circle blue"></div>
+                    <div class="color-name">Blue</div>
+                    <div class="color-emoji">🔵</div>
+                </div>
+                <div class="color-item" data-color="yellow">
+                    <div class="color-circle yellow"></div>
+                    <div class="color-name">Yellow</div>
+                    <div class="color-emoji">🌞</div>
+                </div>
+                <div class="color-item" data-color="green">
+                    <div class="color-circle green"></div>
+                    <div class="color-name">Green</div>
+                    <div class="color-emoji">🍀</div>
+                </div>
+                <div class="color-item" data-color="orange">
+                    <div class="color-circle orange"></div>
+                    <div class="color-name">Orange</div>
+                    <div class="color-emoji">🧡</div>
+                </div>
+                <div class="color-item" data-color="purple">
+                    <div class="color-circle purple"></div>
+                    <div class="color-name">Purple</div>
+                    <div class="color-emoji">🟣</div>
+                </div>
+                <div class="color-item" data-color="pink">
+                    <div class="color-circle pink"></div>
+                    <div class="color-name">Pink</div>
+                    <div class="color-emoji">🌸</div>
+                </div>
+                <div class="color-item" data-color="brown">
+                    <div class="color-circle brown"></div>
+                    <div class="color-name">Brown</div>
+                    <div class="color-emoji">🤎</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Animals Screen -->
+        <div id="animals-screen" class="screen">
+            <div class="header">
+                <button class="back-btn" onclick="showScreen('main-menu')">← Back</button>
+                <h2>🐶 Learn Animals! 🐱</h2>
+            </div>
+            <div class="animals-grid">
+                <div class="animal-item" data-animal="dog" data-sound="woof woof">
+                    <div class="animal-emoji">🐶</div>
+                    <div class="animal-name">Dog</div>
+                    <div class="animal-sound">Woof Woof!</div>
+                </div>
+                <div class="animal-item" data-animal="cat" data-sound="meow meow">
+                    <div class="animal-emoji">🐱</div>
+                    <div class="animal-name">Cat</div>
+                    <div class="animal-sound">Meow Meow!</div>
+                </div>
+                <div class="animal-item" data-animal="cow" data-sound="moo moo">
+                    <div class="animal-emoji">🐄</div>
+                    <div class="animal-name">Cow</div>
+                    <div class="animal-sound">Moo Moo!</div>
+                </div>
+                <div class="animal-item" data-animal="pig" data-sound="oink oink">
+                    <div class="animal-emoji">🐷</div>
+                    <div class="animal-name">Pig</div>
+                    <div class="animal-sound">Oink Oink!</div>
+                </div>
+                <div class="animal-item" data-animal="duck" data-sound="quack quack">
+                    <div class="animal-emoji">🦆</div>
+                    <div class="animal-name">Duck</div>
+                    <div class="animal-sound">Quack Quack!</div>
+                </div>
+                <div class="animal-item" data-animal="sheep" data-sound="baa baa">
+                    <div class="animal-emoji">🐑</div>
+                    <div class="animal-name">Sheep</div>
+                    <div class="animal-sound">Baa Baa!</div>
+                </div>
+                <div class="animal-item" data-animal="horse" data-sound="neigh neigh">
+                    <div class="animal-emoji">🐴</div>
+                    <div class="animal-name">Horse</div>
+                    <div class="animal-sound">Neigh Neigh!</div>
+                </div>
+                <div class="animal-item" data-animal="chicken" data-sound="cluck cluck">
+                    <div class="animal-emoji">🐔</div>
+                    <div class="animal-name">Chicken</div>
+                    <div class="animal-sound">Cluck Cluck!</div>
+                </div>
+                <div class="animal-item" data-animal="elephant" data-sound="trumpet trumpet">
+                    <div class="animal-emoji">🐘</div>
+                    <div class="animal-name">Elephant</div>
+                    <div class="animal-sound">Trumpet!</div>
+                </div>
+                <div class="animal-item" data-animal="lion" data-sound="roar roar">
+                    <div class="animal-emoji">🦁</div>
+                    <div class="animal-name">Lion</div>
+                    <div class="animal-sound">Roar Roar!</div>
+                </div>
+                <div class="animal-item" data-animal="monkey" data-sound="ooh ooh ah ah">
+                    <div class="animal-emoji">🐵</div>
+                    <div class="animal-name">Monkey</div>
+                    <div class="animal-sound">Ooh Ooh Ah!</div>
+                </div>
+                <div class="animal-item" data-animal="frog" data-sound="ribbit ribbit">
+                    <div class="animal-emoji">🐸</div>
+                    <div class="animal-name">Frog</div>
+                    <div class="animal-sound">Ribbit Ribbit!</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Celebration overlay -->
+        <div id="celebration" class="celebration">
+            <div class="celebration-content">
+                <div class="celebration-emoji">🎉</div>
+                <div class="celebration-text">Great job!</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
